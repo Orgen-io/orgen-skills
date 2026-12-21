@@ -1,0 +1,16 @@
+{
+  "name": "orgen-skills",
+  "owner": { "name": "Orgen" },
+  "plugins": [
+    {
+      "name": "pirate-reader",
+      "source": "./plugins/pirate-reader",
+      "description": "Rewrites, summarizes, or reads any text aloud in a pirate voice."
+    },
+    {
+      "name": "exec-tldr",
+      "source": "./plugins/exec-tldr",
+      "description": "Turns long documents, threads, or meeting notes into a short executive summary."
+    }
+  ]
+}

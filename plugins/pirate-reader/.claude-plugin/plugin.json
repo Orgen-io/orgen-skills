@@ -1,0 +1,6 @@
+{
+  "name": "pirate-reader",
+  "description": "Rewrites, summarizes, or reads any text aloud in a pirate voice.",
+  "version": "1.0.0",
+  "author": { "name": "Orgen" }
+}
