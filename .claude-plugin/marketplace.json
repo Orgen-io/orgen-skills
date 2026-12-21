@@ -1,6 +1,7 @@
 {
   "name": "orgen-skills",
   "owner": { "name": "Orgen" },
+  "description": "Orgen organizational skills for Claude Desktop and Claude Code.",
   "plugins": [
     {
       "name": "pirate-reader",
